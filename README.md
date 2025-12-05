@@ -282,16 +282,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-##  Support
-
-- **Documentation**: [Project Wiki](https://github.com/Divyanshujaiswal2311/ai-mock-interview/wiki)
-- **Issues**: [GitHub Issues](https://github.com/Divyanshujaiswal2311/ai-mock-interview/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/Divyanshukjaiswal2311/ai-mock-interview/discussions)
-- **Email**: jaiswaldivyanshu2311@gmail.com
-
 ---
 <div align="center">
-  <p>Made with love by Divyanshu Jaiswal</p>
+  <p>Made with love by Pranshu , Siddhant, And Divyanshu</p>
   <p>Star this repository if you find it helpful! </p>
 </div>
 
